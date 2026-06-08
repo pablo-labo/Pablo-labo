@@ -1,148 +1,130 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=800&color=4F8CC9&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Rongbang+Cheng+%E7%A8%8B%E8%8D%A3%E9%82%A6+%F0%9F%91%8B;M.S.+CS+%40+University+of+Sydney;Working+on+Efficient+LLM+Inference+%E2%9A%A1;Speculative+Decoding+%C2%B7+Edge+AI+%C2%B7+Scheduling" alt="Typing SVG" />
-</h1>
+<h1 align="center">Rongbang Cheng &nbsp;·&nbsp; 程荣邦</h1>
 
 <p align="center">
-  <a href="https://pablo-labo.github.io">
-    <img src="https://img.shields.io/badge/Homepage-pablo--labo.github.io-4F8CC9?style=for-the-badge&logo=githubpages&logoColor=white" />
-  </a>
-  <a href="mailto:rche0265@uni.sydney.edu.au">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=pablo-labo&label=Profile%20views&color=4F8CC9&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/pablo-labo?label=Followers&style=for-the-badge&color=4F8CC9" />
+  M.S. in Computer Science &nbsp;·&nbsp; The University of Sydney<br>
+  <i>Efficient LLM Inference &nbsp;·&nbsp; Speculative Decoding &nbsp;·&nbsp; Edge AI</i>
+</p>
+
+<p align="center">
+  <a href="https://pablo-labo.github.io">Homepage</a> &nbsp;·&nbsp;
+  <a href="mailto:rche0265@uni.sydney.edu.au">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/pablo-labo">GitHub</a>
 </p>
 
 ---
 
-### 🧠 About Me
+### About
 
-```yaml
-name:        Rongbang Cheng (程荣邦)
-education:   M.S. Computer Science, University of Sydney
-             B.Eng Cyberspace Security, Harbin Institute of Technology
-location:    Sydney, Australia 🇦🇺
-advisor:     Prof. Nguyen H. Tran
-interests:   [LLM Inference Systems, Edge Intelligence, Applied Optimization]
-fun_fact:    "I once built a wearable that helps memory-impaired patients
-              recognize faces — and it won a Most Creative Award 🏆"
-```
+I am an M.S. student in Computer Science at the [University of Sydney](https://www.sydney.edu.au/), advised by [Prof. Nguyen H. Tran](https://www.sydney.edu.au/engineering/about/our-people/academic-staff/nguyen-tran.html). I received my B.Eng. (2024) in Cyberspace Security from the [Harbin Institute of Technology](http://en.hit.edu.cn/).
 
----
+My research sits at the intersection of **systems and machine learning**, with a current focus on **efficient LLM inference** — scheduling, speculative decoding, and resource allocation in edge / distributed settings.
 
-### 🔭 What I'm Working On
+### Research Interests
 
-> 🎓 **SpecSpeed** — Multi-client speculative decoding scheduling. Capped greedy scheduler that beats GoodSpeed by **+316%** throughput; provably optimal on **228/228** grid points.
-> 
-> 📡 **G-FAST** *(in submission, SIGMETRICS / INFOCOM 2026)* — Freshness-aware speculative decoding for real-time edge inference.
-> 
-> ☁️ **SpecDiff** — Cloud-edge speculative decoding with diffusion drafters & gradient-based distributed scheduling.
+- **LLM Inference Systems** — speculative decoding, multi-client scheduling, verifier-budget coupling
+- **Edge Intelligence** — cloud-edge collaborative inference, age-of-information aware scheduling
+- **Applied Optimization** — gradient-based scheduling, KKT analysis, fluid-model approximation
 
----
+### Selected Research
 
-### 🛠️ Tech Stack
+**SpecSpeed** &nbsp;·&nbsp; *Master's Thesis, 2026*
+Multi-client speculative decoding scheduling under verifier-budget coupling. Proved unimodality of the SSD service curve; designed a peak-detecting greedy scheduler (**CappedSSDScheduler**) achieving **+316% throughput** over GoodSpeed, with provable global optimality verified by a DP + MILP oracle on **228/228** calibrated grid points.
 
+**G-FAST** &nbsp;·&nbsp; *In submission, SIGMETRICS / INFOCOM 2026*
+Freshness-aware speculative decoding for real-time edge inference. Contributed to the *Timely Goodput* metric formulation connecting Age-of-Information to SSD scheduling, and the LIFO-and-Drop versus FIFO trade-off analysis.
+
+**SpecDiff** &nbsp;·&nbsp; *Collaboration with PhD researcher, 2025 — present*
+Cloud-edge LLM inference with diffusion-model drafters; gradient-based distributed scheduling over per-client draft length and best-of-$K$ parameters under shared verifier budgets.
+
+### Education
+
+- **M.S. in Computer Science**, University of Sydney &nbsp;·&nbsp; *2024.09 — Present*
+- **B.Eng. in Cyberspace Security**, Harbin Institute of Technology &nbsp;·&nbsp; *2020.09 — 2024.06*
+
+### Honors
+
+- *Most Creative Award (2nd Place)*, CodingFest 2025 — *Forget Me Not*, a wearable for memory care
+
+### Contact
+
+`rche0265@uni.sydney.edu.au` &nbsp;·&nbsp; full CV, projects, and news on the [homepage](https://pablo-labo.github.io).
+
+<br>
+
+<!-- =====================================================================
+     OPTIONAL ANIMATIONS / VISUAL ELEMENTS
+     Pick what you like, comment out (wrap with <!-- ... -->) what you don't.
+     ===================================================================== -->
+
+<!-- ① Typing header (subtle, academic phrasing) ------------------------- -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,pytorch,tensorflow,fastapi,linux,git,latex,vscode,bash&perline=12" />
+  <img src="https://readme-typing-svg.demolab.com?font=Source+Serif+Pro&weight=500&size=20&duration=4000&pause=1000&color=555555&center=true&vCenter=true&width=720&lines=Designed+for+clarity%2C+optimized+for+throughput.;Scheduling+%C2%B7+Speculative+Decoding+%C2%B7+Edge+AI" alt="quote" />
 </p>
 
+<!-- ② GitHub stats card (minimal theme) --------------------------------- -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Speculative_Decoding-FF6B6B?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" />
-  <img src="https://img.shields.io/badge/KeyBERT-FFCA28?style=flat-square&logo=python&logoColor=black" />
-  <img src="https://img.shields.io/badge/Qwen-7B68EE?style=flat-square&logo=alibabacloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/HiGHS_MILP-2E8B57?style=flat-square&logo=gnu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit_learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=pablo-labo&show_icons=true&theme=graywhite&hide_border=true&include_all_commits=true&count_private=true&card_width=420" />
 </p>
 
----
-
-### 📌 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🚀 SpecSpeed</h4>
-      <p><i>Master's Thesis · 105 pages</i></p>
-      <p>Multi-client SSD scheduling under verifier-budget coupling. Proves unimodality of the SSD service curve; <b>CappedSSDScheduler</b> achieves <b>+316% throughput vs GoodSpeed</b>. Cross-validated against DP + MILP oracle.</p>
-      <p><code>Python</code> <code>Optimization</code> <code>HiGHS</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🧓 Forget Me Not <sub>🏆 2nd Place, CodingFest 2025</sub></h4>
-      <p><i>Smart wearable for memory care</i></p>
-      <p>On-device LLM (<b>Qwen 0.6B</b>) + FAISS face recognition + fall detection. Custom prompt-chains generate memory-stimulation narratives, then TTS to voice. FastAPI backend.</p>
-      <p><code>LLM</code> <code>FAISS</code> <code>FastAPI</code> <code>Edge AI</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🌐 EduCareer Bridge</h4>
-      <p><i>Vacation Research Internship</i></p>
-      <p>End-to-end pipeline aligning cybersecurity curricula with job-market demand. Web scraping → SVM/RF clustering → KeyBERT skill extraction → sparse-coding course mapping.</p>
-      <p><code>NLP</code> <code>KeyBERT</code> <code>Sparse Coding</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🔬 Histopathology Classification</h4>
-      <p><i>SVM vs MLP vs CNN on PathMNIST</i></p>
-      <p>Compared three classifiers on colorectal histology. RBF-SVM <b>67.1%</b>, Deep MLP <b>80.4%</b>, CNN <b>81.8%</b>. KerasTuner-driven architecture search.</p>
-      <p><code>PyTorch</code> <code>CNN</code> <code>SVM</code></p>
-    </td>
-  </tr>
-</table>
-
----
-
-### 📊 GitHub Stats
-
+<!-- ③ Top languages (compact, academic-friendly theme) ------------------ -->
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=pablo-labo&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pablo-labo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pablo-labo&layout=compact&theme=graywhite&hide_border=true&langs_count=6&card_width=420" />
 </p>
 
+<!-- ④ Contribution activity graph (line chart, low-key) ----------------- -->
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pablo-labo&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pablo-labo&theme=minimal&hide_border=true&area=true&color=4F8CC9&line=4F8CC9&point=2D5F8B" />
 </p>
 
+<!-- ⑤ Snake eating contribution grid (cute, mildly playful) ------------- -->
+<!-- Requires a GitHub Action — see https://github.com/Platane/snk -->
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=pablo-labo&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
+  <img src="https://raw.githubusercontent.com/pablo-labo/pablo-labo/output/github-contribution-grid-snake.svg" alt="snake animation" />
 </p>
 
----
-
-### 📈 Contribution Graph
-
+<!-- ⑥ Streak stats (current / longest contribution streak) -------------- -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pablo-labo&theme=tokyo-night&hide_border=true&area=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pablo-labo&theme=graywhite&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
 </p>
 
----
-
-### 🏆 Honors
-
+<!-- ⑦ Profile trophies (academic theme, no background) ------------------ -->
 <p align="center">
-  <img src="https://img.shields.io/badge/🥈_Most_Creative_Award_2nd_Place-CodingFest_2025-FFD700?style=for-the-badge" />
+  <img src="https://github-profile-trophy.vercel.app/?username=pablo-labo&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=10" />
 </p>
 
----
-
-### 📫 Get in Touch
-
+<!-- ⑧ Profile view counter (low-key academic placement) ----------------- -->
 <p align="center">
-  <a href="mailto:rche0265@uni.sydney.edu.au">
-    <img src="https://img.shields.io/badge/USyd_Email-rche0265%40uni.sydney.edu.au-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" />
-  </a>
-  <a href="mailto:erojar2001@gmail.com">
-    <img src="https://img.shields.io/badge/Personal-erojar2001%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://pablo-labo.github.io">
-    <img src="https://img.shields.io/badge/Academic_Site-pablo--labo.github.io-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=pablo-labo&label=Profile%20views&color=gray&style=flat" />
 </p>
 
+<!-- ⑨ Daily quote / dev quote (refreshes per render) -------------------- -->
 <p align="center">
-  <i>"Designed for clarity, optimized for throughput." — and so should be the schedulers.</i>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" />
 </p>
 
+<!-- ⑩ Wave footer (kept from previous version) -------------------------- -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer&reversal=true" />
 </p>
+
+<!-- ── Footer variations (alternatives to ⑩) ──────────────────────────── -->
+<!-- (a) Soft pastel wave -->
+<!--
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=100&section=footer" />
+</p>
+-->
+<!-- (b) Slim solid bar -->
+<!--
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=4F8CC9&height=4" />
+</p>
+-->
+<!-- (c) Egg-curve footer -->
+<!--
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=egg&color=gradient&customColorList=12,20,30&height=140&section=footer" />
+</p>
+-->
+
+<p align="center"><sub>© 2026 Rongbang Cheng</sub></p>
