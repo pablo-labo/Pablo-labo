@@ -51,80 +51,16 @@ Cloud-edge LLM inference with diffusion-model drafters; gradient-based distribut
 
 <br>
 
-<!-- =====================================================================
-     OPTIONAL ANIMATIONS / VISUAL ELEMENTS
-     Pick what you like, comment out (wrap with <!-- ... -->) what you don't.
-     ===================================================================== -->
-
-<!-- ① Typing header (subtle, academic phrasing) ------------------------- -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Source+Serif+Pro&weight=500&size=20&duration=4000&pause=1000&color=555555&center=true&vCenter=true&width=720&lines=Designed+for+clarity%2C+optimized+for+throughput.;Scheduling+%C2%B7+Speculative+Decoding+%C2%B7+Edge+AI" alt="quote" />
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=pablo-labo&label=views&color=gray&style=flat" alt="profile views" />
 </p>
 
-<!-- ② GitHub stats card (minimal theme) --------------------------------- -->
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=pablo-labo&show_icons=true&theme=graywhite&hide_border=true&include_all_commits=true&count_private=true&card_width=420" />
+<p align="center" style="font-family: 'EB Garamond', 'Cormorant Garamond', serif; color: #8a8a8a; font-size: 0.85em; letter-spacing: 0.05em;">
+  <i>Perseverantia et Industria</i> &nbsp;·&nbsp; 固執乾乾
 </p>
 
-<!-- ③ Top languages (compact, academic-friendly theme) ------------------ -->
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pablo-labo&layout=compact&theme=graywhite&hide_border=true&langs_count=6&card_width=420" />
-</p>
-
-<!-- ④ Contribution activity graph (line chart, low-key) ----------------- -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pablo-labo&theme=minimal&hide_border=true&area=true&color=4F8CC9&line=4F8CC9&point=2D5F8B" />
-</p>
-
-<!-- ⑤ Snake eating contribution grid (cute, mildly playful) ------------- -->
-<!-- Requires a GitHub Action — see https://github.com/Platane/snk -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/pablo-labo/pablo-labo/output/github-contribution-grid-snake.svg" alt="snake animation" />
-</p>
-
-<!-- ⑥ Streak stats (current / longest contribution streak) -------------- -->
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pablo-labo&theme=graywhite&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
-</p>
-
-<!-- ⑦ Profile trophies (academic theme, no background) ------------------ -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=pablo-labo&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=10" />
-</p>
-
-<!-- ⑧ Profile view counter (low-key academic placement) ----------------- -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pablo-labo&label=Profile%20views&color=gray&style=flat" />
-</p>
-
-<!-- ⑨ Daily quote / dev quote (refreshes per render) -------------------- -->
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" />
-</p>
-
-<!-- ⑩ Wave footer (kept from previous version) -------------------------- -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer&reversal=true" />
 </p>
-
-<!-- ── Footer variations (alternatives to ⑩) ──────────────────────────── -->
-<!-- (a) Soft pastel wave -->
-<!--
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=100&section=footer" />
-</p>
--->
-<!-- (b) Slim solid bar -->
-<!--
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=4F8CC9&height=4" />
-</p>
--->
-<!-- (c) Egg-curve footer -->
-<!--
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=egg&color=gradient&customColorList=12,20,30&height=140&section=footer" />
-</p>
--->
 
 <p align="center"><sub>© 2026 Rongbang Cheng</sub></p>
